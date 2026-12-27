@@ -2,7 +2,7 @@
 
 **OpenSCENARIO DSL (OpenSCENARIO 2) in the browser — write, validate, preview.**
 
-[Open Editor](https://osc2studio.online/app/) · [Website](https://osc2studio.online) · [Docs](https://docs.osc2studio.online)
+[Open Editor](https://oscilla.online/app/) · [Website](https://oscilla.online) · [Docs](https://docs.oscilla.online)
 
 ![Oscilla: OpenSCENARIO DSL editor with live 3D scene preview](./image.png)
 
@@ -21,9 +21,9 @@ preview and OpenDRIVE map exploration — all in the browser, with nothing to in
 
 ## Quick start
 
-1. **Open** [osc2studio.online/app](https://osc2studio.online/app/) — no installation.
+1. **Open** [oscilla.online/app](https://oscilla.online/app/) — no installation.
 2. **Sign in or continue as a guest.** Guests can edit and validate; the 3D previews (scenes and maps) need an account.
 3. **Write** a scenario — completion and validation run as you type.
 4. **Preview** scenes and maps, then **download** your `.osc` files for simulation.
 
-Latest release: [v0.0.4](https://docs.osc2studio.online/blog/release-v0.0.4).
+Latest release: [v0.0.4](https://docs.oscilla.online/blog/release-v0.0.4).
